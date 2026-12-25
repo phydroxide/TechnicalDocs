@@ -26,6 +26,7 @@ To avoid hosting for 15/month, we're going to build our own.
 [Fandom Wiki - Setting up a minecraft server](https://minecraft.fandom.com/wiki/Tutorials/Setting_up_a_server).
 
 1) [Setup Linux on UTM](AppleUTMLinux.md)
+https://docs.getutm.app/guides/ubuntu/
 
 
 ## Open Questions
